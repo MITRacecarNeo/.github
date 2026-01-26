@@ -12,11 +12,15 @@ Welcome to the RACECAR Neo Github Org! This is a set of projects and repositorie
 
 Follow the instructions in the [racecar-neo-installer](https://github.com/MITRacecarNeo/racecar-neo-installer) repository to set up the RACECAR environment on a host computer.
 
+---
+
 ### 2 | Check Out the Documentation!
 
 The RACECAR Neo ecosystem uses a custom Python library to interface between the virtual and physical RACECAR systems.
 This library contains high-level functions for accessing sensor data and controlling actuators, as well as utility functions for processing sensor data.
 View the documentation here: [racecar-neo-library](https://mitracecarneo.github.io/racecar-neo-library/)
+
+---
 
 ### 3 | Build Your Own Car!
 
