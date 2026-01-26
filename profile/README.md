@@ -3,7 +3,7 @@
 Welcome to the RACECAR Neo Github Org! This is a set of projects and repositories that runs the backbone of the RACECAR Neo platform, an educational autonomous robotics ecosystem created for the MIT Beaver Works Summer Institute (BWSI) Autonomous RACECAR Course.
 
 <p align="center">
-  <img width="500" height="500" alt="BWSI_Racecar_Art-06 (2)" src="https://github.com/user-attachments/assets/fed7b98d-3be8-4d11-974d-98c0567c35ac" />
+  <img width="250" height="250" alt="BWSI_Racecar_Art-06 (2)" src="https://github.com/user-attachments/assets/fed7b98d-3be8-4d11-974d-98c0567c35ac" />
 </p>
 
 ---
