@@ -31,7 +31,7 @@ a self-driving car in a simulator, then run the same Python programs on a real o
 ## Getting Started
 
 You do not need a car. The installer sets up the simulator, the Python library and
-the labs on Windows 10 or 11, macOS, or Ubuntu 20.04 or newer. It takes about
+the labs on Windows 10 or 11, macOS, or Ubuntu 22.04 or newer. It takes about
 15 minutes.
 
 1. On Windows, open PowerShell, run `wsl --install` and restart the computer. Use the
@@ -78,9 +78,10 @@ The Neo V2 is a 1:14 scale autonomous car. The parts cost about $2,000.
 
 | Repository | Purpose | Version | Last Commit |
 | --- | --- | :---: | :---: |
-| [**racecar-neo-installer**](https://github.com/MITRacecarNeo/racecar-neo-installer) | Setup of everything on your own computer. Start here. | | ![Last commit](https://img.shields.io/github/last-commit/MITRacecarNeo/racecar-neo-installer?style=flat-square&label=&color=505166) |
+| [**racecar-neo-installer**](https://github.com/MITRacecarNeo/racecar-neo-installer) | Setup of everything on your own computer. Start here. | ![Version](https://img.shields.io/github/v/tag/MITRacecarNeo/racecar-neo-installer?sort=date&style=flat-square&label=&color=A01936) | ![Last commit](https://img.shields.io/github/last-commit/MITRacecarNeo/racecar-neo-installer?style=flat-square&label=&color=505166) |
 | [**RacecarNeo-Simulator**](https://github.com/MITRacecarNeo/RacecarNeo-Simulator) | Virtual twin of the car, with labs and race courses | ![Version](https://img.shields.io/github/v/tag/MITRacecarNeo/RacecarNeo-Simulator?sort=date&style=flat-square&label=&color=A01936) | ![Last commit](https://img.shields.io/github/last-commit/MITRacecarNeo/RacecarNeo-Simulator?style=flat-square&label=&color=505166) |
 | [**racecar-neo-library**](https://github.com/MITRacecarNeo/racecar-neo-library) | Python library for the simulator and the car | ![Version](https://img.shields.io/github/v/tag/MITRacecarNeo/racecar-neo-library?sort=date&style=flat-square&label=&color=A01936) | ![Last commit](https://img.shields.io/github/last-commit/MITRacecarNeo/racecar-neo-library?style=flat-square&label=&color=505166) |
+| [**racecar-neo-modblocks**](https://github.com/MITRacecarNeo/racecar-neo-modblocks) | Block programming that becomes Python | ![Version](https://img.shields.io/github/v/tag/MITRacecarNeo/racecar-neo-modblocks?sort=date&style=flat-square&label=&color=A01936) | ![Last commit](https://img.shields.io/github/last-commit/MITRacecarNeo/racecar-neo-modblocks?style=flat-square&label=&color=505166) |
 | [**racecar_neo_ros2_driver**](https://github.com/MITRacecarNeo/racecar_neo_ros2_driver) | ROS 2 software that runs on the car | ![Version](https://img.shields.io/github/v/tag/MITRacecarNeo/racecar_neo_ros2_driver?sort=date&style=flat-square&label=&color=A01936) | ![Last commit](https://img.shields.io/github/last-commit/MITRacecarNeo/racecar_neo_ros2_driver?style=flat-square&label=&color=505166) |
 | [**racecar-pit-firmware**](https://github.com/MITRacecarNeo/racecar-pit-firmware) | Firmware for the NEO-PIT circuit board | ![Version](https://img.shields.io/github/v/tag/MITRacecarNeo/racecar-pit-firmware?sort=date&style=flat-square&label=&color=A01936) | ![Last commit](https://img.shields.io/github/last-commit/MITRacecarNeo/racecar-pit-firmware?style=flat-square&label=&color=505166) |
 
